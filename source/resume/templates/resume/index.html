@@ -1,0 +1,715 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Resume Website Template Free Download</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Resume Website Template Free Download" name="keywords" />
+    <meta content="Resume Website Template Free Download" name="description" />
+
+    <!-- Favicon -->
+    <link href=" {% static 'resume/img/favicon.ico' %}" rel="icon" />
+
+    <!-- Google Fonts -->
+    s
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Libraries -->
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="lib/slick/slick.css" rel="stylesheet" />
+    <link
+      href="{% static 'resume/lib/slick/slick-theme.css' %}"
+      rel="stylesheet"
+    />
+    <link
+      href="{% static 'resume/lib/lightbox/css/lightbox.min.css' %}"
+      rel="stylesheet"
+    />
+
+    <!-- Template Stylesheet -->
+    <link href="{% static 'resume/css/style.css' %}" rel="stylesheet" />
+  </head>
+
+  <body data-spy="scroll" data-target=".navbar" data-offset="51">
+    <div class="wrapper">
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <img src="{% static 'resume/img/profile.webp' %}" alt="Image" />
+        </div>
+        <div class="sidebar-content">
+          <nav class="navbar navbar-expand-md bg-dark navbar-dark">
+            <a href="#" class="navbar-brand">Navigation</a>
+            <button
+              type="button"
+              class="navbar-toggler"
+              data-toggle="collapse"
+              data-target="#navbarCollapse"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+              <ul class="nav navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="#header"
+                    >Home<i class="fa fa-home"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#about"
+                    >About<i class="fa fa-address-card"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#experience"
+                    >Experience<i class="fa fa-star"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#service"
+                    >Service<i class="fa fa-tasks"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#portfolio"
+                    >Portfolio<i class="fa fa-file-archive"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact"
+                    >Contact<i class="fa fa-envelope"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <a
+            href="https://github.com/mmalizadgan"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="content">
+        <!-- Header Start -->
+        <div class="header" id="header">
+          <div class="content-inner">
+            <p>I'm</p>
+            <h1>
+              Mohammad Mahdi <br />
+              Alizadgan
+            </h1>
+            <h2></h2>
+            <div class="typed-text">
+              Web Developer, Backend Developer, Apps Developer, flutter
+              Developer
+            </div>
+          </div>
+        </div>
+        <!-- Header End -->
+
+        <!-- Large Button Start -->
+        <div class="large-btn">
+          <div class="content-inner">
+            <a class="btn" href="#"><i class="fa fa-download"></i>Resume</a>
+            <a class="btn" href="#"
+              ><i class="fa fa-hands-helping"></i>Hire Me</a
+            >
+          </div>
+        </div>
+        <!-- Large Button End -->
+
+        <!-- About Start -->
+        <div class="about" id="about">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>About Me</h2>
+            </div>
+            <div class="row align-items-center">
+              <div class="col-md-6 col-lg-5">
+                <img src="{% static 'resume/img/profile.webp' %}" alt="Image" />
+              </div>
+              <div class="col-md-6 col-lg-7">
+                <p>
+                  I'm Mohammad Mahdi Alizadgan, a software developer passionate
+                  about building practical, user-focused applications and
+                  exploring modern technologies. My primary focus is Flutter
+                  development, where I enjoy creating cross-platform mobile
+                  applications with clean architecture, maintainable code, and
+                  efficient state management. I also work with Python and Django
+                  to develop web applications and backend systems. I believe in
+                  continuous learning, problem-solving, and improving my
+                  development skills through hands-on projects. I'm particularly
+                  interested in software architecture, networking, and
+                  cybersecurity. My goal is to build reliable, scalable, and
+                  meaningful software while continuously growing as a developer.
+                  <br />
+                  <br />
+                  من محمدمهدی علیزادگان هستم؛ توسعه‌دهنده نرم‌افزار و علاقه‌مند
+                  به ساخت اپلیکیشن‌های مدرن و حل مسائل واقعی با استفاده از
+                  فناوری. تمرکز اصلی من بر توسعه اپلیکیشن‌های موبایل با Flutter
+                  است. همچنین در زمینه توسعه وب‌اپلیکیشن‌ها و سیستم‌های سمت سرور
+                  با Python و Django فعالیت می‌کنم. به یادگیری معماری نرم‌افزار،
+                  نوشتن کدهای تمیز و قابل نگهداری و ارتقای مهارت‌هایم از طریق
+                  پروژه‌های عملی علاقه‌مندم. همچنین به حوزه‌های شبکه و امنیت
+                  سایبری علاقه دارم. باور دارم یادگیری مستمر و تبدیل ایده‌ها به
+                  راهکارهای نرم‌افزاری کاربردی، بخش مهمی از مسیر رشد یک
+                  توسعه‌دهنده است.
+                </p>
+                <a class="btn" href="#">Hire Me</a>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <div class="skills">
+                  <div class="skill-name">
+                    <p>dart</p>
+                    <p>85%</p>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      role="progressbar"
+                      aria-valuenow="85"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    ></div>
+                  </div>
+                  <div class="skill-name">
+                    <p>C#</p>
+                    <p>50%</p>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      role="progressbar"
+                      aria-valuenow="50"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="skills">
+                  <div class="skill-name">
+                    <p>Development</p>
+                    <p>90%</p>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      role="progressbar"
+                      aria-valuenow="90"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    ></div>
+                  </div>
+                  <div class="skill-name">
+                    <p>flutter</p>
+                    <p>85%</p>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      role="progressbar"
+                      aria-valuenow="85"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Education Start -->
+        <!-- Education Start -->
+        <div class="education" id="education">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>Education | تحصیلات</h2>
+            </div>
+
+            <div class="row align-items-center">
+              <!-- Bachelor's Degree -->
+              <div class="col-md-6">
+                <div class="edu-col">
+                  <span> 21-Feb-2022 <i>to</i> 01-Sep-2026 </span>
+
+                  <h3>Bachelor's Degree</h3>
+
+                  <p>
+                    Bachelor of Professional Engineering in Computer Engineering
+                    <br />
+                    National University of Skills, Shahid Jabarian Technical
+                    College, Hamedan, Iran
+                    <br /><br />
+                    کارشناسی مهندسی حرفه‌ای کامپیوتر
+                    <br />
+                    دانشگاه ملی مهارت، آموزشکده فنی و حرفه‌ای شهید جباریان،
+                    همدان
+                  </p>
+                </div>
+              </div>
+
+              <!-- Flutter Course -->
+              <div class="col-md-6">
+                <div class="edu-col">
+                  <span> Completed <i>|</i> تکمیل‌شده </span>
+
+                  <h3>Flutter Development Course</h3>
+
+                  <p>
+                    Yaghout Flutter Training Course
+                    <br />
+                    DaniJet Educational Platform
+                    <br /><br />
+                    دوره آموزشی یاقوت فلاتر
+                    <br />
+                    پلتفرم آموزشی دانیجت
+                  </p>
+                </div>
+              </div>
+
+              <!-- Research Paper -->
+              <div class="col-md-6">
+                <div class="edu-col">
+                  <span> Research & Publication <i>|</i> مقاله علمی </span>
+
+                  <h3>Research Paper & Conference Presentation</h3>
+
+                  <p>
+                    A Hybrid Architecture-Based Student Course Selection
+                    Recommendation System.
+                    <br />
+                    Presented at the 8th National Conference on New Technologies
+                    in Electrical, Computer and Mechanical Engineering of Iran.
+                    <br /><br />
+                    سیستم کمک انتخاب واحد؛ توسعه یک موتور توصیه‌گر انتخاب واحد
+                    دانشجویی مبتنی بر معماری هیبریدی.
+                    <br />
+                    ارائه‌شده در هشتمین همایش ملی فناوری‌های نوین در مهندسی برق،
+                    کامپیوتر و مکانیک ایران.
+                  </p>
+                </div>
+                <div class="mt-3">
+                  <a
+                    href="{% static 'resume/img/conference-certificate.jpg' %}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="{% static 'resume/img/conference-certificate.jpg' %}"
+                      alt="Conference Paper Certificate"
+                      class="img-fluid"
+                      style="max-width: 100%; height: auto; border-radius: 8px"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Education End -->
+
+        ```html ```html
+        <!-- Experience Start -->
+        <div class="experience" id="experience">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>Experience</h2>
+            </div>
+
+            <div class="row align-items-center">
+              <!-- Internship I -->
+              <div class="col-md-6">
+                <div class="exp-col">
+                  <span>Start Date <i>to</i> End Date</span>
+
+                  <h3>Mahd Rayan Sadad Alvand</h3>
+                  <h4>Hamedan, Iran</h4>
+                  <h5>Software Developer Intern (Internship I)</h5>
+
+                  <p>
+                    Participated in a software development project using
+                    Angular, gaining practical experience in frontend
+                    development.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Internship II -->
+              <div class="col-md-6">
+                <div class="exp-col">
+                  <span>Start Date <i>to</i> End Date</span>
+
+                  <h3>Mahd Rayan Sadad Alvand</h3>
+                  <h4>Hamedan, Iran</h4>
+                  <h5>Software Developer Intern (Internship II)</h5>
+
+                  <p>
+                    Worked on software development projects involving Python,
+                    OpenCV, and Flutter, gaining practical experience in image
+                    processing and mobile app development.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Experience End -->
+        ``` ```
+        <!-- Service Start -->
+        <div class="service" id="service">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>Services</h2>
+            </div>
+            <div class="row align-items-center">
+              <div class="col-md-6">
+                <div class="srv-col">
+                  <i class="fa fa-mobile-alt"></i>
+                  <h3>Flutter App Development</h3>
+                  <p>
+                    Developing cross-platform mobile applications with Flutter
+                    and Dart, focusing on clean code and responsive user
+                    interfaces.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="srv-col">
+                  <i class="fa fa-code"></i>
+                  <h3>Django Web Development</h3>
+                  <p>
+                    Building dynamic web applications using Django, Python, and
+                    PostgreSQL with a focus on functionality and reliability.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="srv-col">
+                  <i class="fa fa-database"></i>
+                  <h3>Database Development</h3>
+                  <p>
+                    Designing and managing relational databases using PostgreSQL
+                    and SQLite to organize and manage application data.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="srv-col">
+                  <i class="fa fa-laptop-code"></i>
+                  <h3>Responsive Web Development</h3>
+                  <p>
+                    Creating responsive and user-friendly web interfaces using
+                    HTML, CSS, Bootstrap, and Django templates.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Service End -->
+
+        <!-- Portfolio Start -->
+        <div class="portfolio" id="portfolio">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>Portfolio</h2>
+            </div>
+
+            <div class="row">
+              <div class="col-lg-12">
+                <ul id="portfolio-flters">
+                  <li data-filter="*" class="filter-active">All</li>
+                  <li data-filter=".flutter">Flutter</li>
+                  <li data-filter=".website">Website</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="row portfolio-container">
+              <!-- ATLAR -->
+              <div class="col-lg-4 col-md-6 portfolio-item website">
+                <div class="portfolio-wrap">
+                  <figure>
+                    <img
+                      src="{% static 'resume/img/atlar.png' %}"
+                      class="img-fluid"
+                      alt="ATLAR Textile Website"
+                    />
+
+                    <a
+                      href="{% static 'resume/img/atlar.png' %}"
+                      data-lightbox="portfolio"
+                      data-title="ATLAR Textile"
+                      class="link-preview"
+                      title="Preview"
+                    >
+                      <i class="fa fa-eye"></i>
+                    </a>
+
+                    <a
+                      href="https://www.atlartextile.ir"
+                      class="link-details"
+                      title="Visit Website"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i class="fa fa-link"></i>
+                    </a>
+
+                    <a
+                      class="portfolio-title"
+                      href="https://www.atlartextile.ir"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      ATLAR <span>Django Web Development</span>
+                    </a>
+                  </figure>
+                </div>
+              </div>
+
+              <!-- HOTELINO -->
+              <div class="col-lg-4 col-md-6 portfolio-item flutter">
+                <div class="portfolio-wrap">
+                  <figure>
+                    <img
+                      src="{% static 'resume/img/hotelino.jpg' %}"
+                      class="img-fluid"
+                      alt="Hotelino Flutter App"
+                    />
+
+                    <a
+                      href="{% static 'resume/img/hotelino.jpg' %}"
+                      class="link-preview"
+                      data-lightbox="portfolio"
+                      data-title="Hotelino"
+                      title="Preview"
+                    >
+                      <i class="fa fa-eye"></i>
+                    </a>
+
+                    <a
+                      href="https://github.com/mmalizadgan/hotelino"
+                      class="link-details"
+                      title="View on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i class="fa fa-link"></i>
+                    </a>
+
+                    <a
+                      class="portfolio-title"
+                      href="https://github.com/mmalizadgan/hotelino"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Hotelino <span>Flutter Application</span>
+                    </a>
+                  </figure>
+                </div>
+              </div>
+
+              <!-- NFT MARKETPLACE -->
+              <div class="col-lg-4 col-md-6 portfolio-item flutter">
+                <div class="portfolio-wrap">
+                  <figure>
+                    <img
+                      src="{% static 'resume/img/nftmarketplace.jpg' %}"
+                      class="img-fluid"
+                      alt="NFT Marketplace Flutter App"
+                    />
+
+                    <a
+                      href="{% static 'resume/img/nftmarketplace.jpg' %}"
+                      class="link-preview"
+                      data-lightbox="portfolio"
+                      data-title="NFT Marketplace"
+                      title="Preview"
+                    >
+                      <i class="fa fa-eye"></i>
+                    </a>
+
+                    <a
+                      href="https://github.com/mmalizadgan/nftmarketplace"
+                      class="link-details"
+                      title="View on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i class="fa fa-link"></i>
+                    </a>
+
+                    <a
+                      class="portfolio-title"
+                      href="https://github.com/mmalizadgan/nftmarketplace"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      NFT Marketplace <span>Flutter Application</span>
+                    </a>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Portfolio End -->
+
+        ```html
+        <!-- Contact Start -->
+        <div class="contact" id="contact">
+          <div class="content-inner">
+            <div class="content-header">
+              <h2>Contact</h2>
+            </div>
+
+            <div class="row align-items-center">
+              <div class="col-md-6">
+                <div class="contact-info">
+                  <p><i class="fa fa-user"></i>Mohammad Mahdi Alizadgan</p>
+
+                  <p><i class="fa fa-tag"></i>Computer Engineer & Developer</p>
+
+                  <p>
+                    <i class="fa fa-envelope"></i>
+                    <a href="mailto:mmalizadgann@gmail.com">
+                      mmalizadgann@gmail.com
+                    </a>
+                  </p>
+
+                  <div class="social">
+                    <a
+                      class="btn"
+                      href="https://github.com/mmalizadgan"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+
+                    <a
+                      class="btn"
+                      href="YOUR_LINKEDIN_URL"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i class="fab fa-linkedin-in"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="form">
+                  <form>
+                    <div class="form-row">
+                      <div class="form-group col-md-6">
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Your Name"
+                        />
+                      </div>
+
+                      <div class="form-group col-md-6">
+                        <input
+                          type="email"
+                          class="form-control"
+                          placeholder="Your Email"
+                        />
+                      </div>
+                    </div>
+
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Subject"
+                      />
+                    </div>
+
+                    <div class="form-group">
+                      <textarea
+                        class="form-control"
+                        rows="5"
+                        placeholder="Message"
+                      ></textarea>
+                    </div>
+
+                    <div>
+                      <button class="btn" type="submit">Send Message</button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Contact End -->
+        ```
+        <!-- Footer Start -->
+        <div class="footer">
+          <div class="content-inner">
+            <div class="row align-items-center">
+              <div class="col-md-6">
+                <p>
+                  &copy; Copyright
+                  <a href="https://htmlcodex.com">HTML Codex</a>. All Rights
+                  Reserved
+                </p>
+              </div>
+              <div class="col-md-6">
+                <p>Powered by <a href="https://htmlcodex.com">HTML Codex</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Footer Start -->
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'resume/lib/easing/easing.min.js' %}"></script>
+    <script src="{% static 'resume/lib/slick/slick.min.js' %}"></script>
+    <script src="{% static 'resume/lib/typed/typed.min.js' %}"></script>
+    <script src="{% static 'resume/lib/waypoints/waypoints.min.js' %}"></script>
+    <script src="{% static 'resume/lib/isotope/isotope.pkgd.min.js' %}"></script>
+    <script src="{% static 'resume/lib/lightbox/js/lightbox.min.js' %}"></script>
+
+    <!-- Template Javascript -->
+    <script src="{% static 'resume/js/main.js' %}"></script>
+  </body>
+</html>
